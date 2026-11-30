@@ -1,6 +1,8 @@
 # Stage 4 — Transmission-Parts FX Hedging: Market Data and Model Verification
 
-**Date:** November 15, 2026  
+**Original memo date:** November 15, 2026  
+**Market-data revision:** November 18, 2026  
+**Last revised:** November 30, 2026
 **Scenario:** U.S. transmission-parts supplier  
 **Exposure:** €12,000,000 receivable in 91 days  
 **Objective:** Verify market inputs, cross-check hedge calculations, and document any discrepancies.
@@ -62,7 +64,9 @@ The following calculations matched my Excel workbook within normal display round
 
 The FX Lab also identified a parity gap of approximately $669,766, consistent with the workbook's approximately 4.79% forward-rate deviation. This discrepancy remains flagged because the assigned forward quote is not independently verified against executable market rates.
 
-Using the updated USD interest rate, my workbook calculates put hedge net proceeds of $13,084,073.71. The corresponding put proceeds before financing the premium are $13,086,000, producing a $1,926.29 difference attributable to financing the put premium over 91 days at 4.320% annual interest.
+Using the updated USD interest rate, my workbook calculates minimum net put hedge proceeds of $13,084,073.71. Without accounting for the additional premium financing cost, the corresponding net proceeds are $13,086,000, calculated by deducting the initial $176,400 option premium from the gross protected proceeds of $13,262,400.
+
+The workbook carries the initial premium forward for 91 days at the updated USD interest rate of 4.320%, resulting in a total premium cost at settlement of approximately $178,326.29. The additional financing cost of $1,926.29 explains the difference between the financed and unfinanced premium calculations.
 
 The put-premium financing explanation is based on my workbook calculation. The updated FX Lab screenshot confirms the forward, money-market, and parity results, but does not display the put result for an independent comparison.
 
