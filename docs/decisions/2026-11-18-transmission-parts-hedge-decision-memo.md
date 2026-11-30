@@ -96,7 +96,23 @@ Therefore, I would recommend the following before execution:
 3. Obtain current EUR put option premiums and terms for the same settlement horizon.
 4. Recalculate the strategies using the verified quotes before selecting the final hedge.
 
-**Final recommendation:** The forward contract is the preferred strategy under the assigned academic scenario because it provides the highest guaranteed proceeds and strong cash-flow certainty. For an actual transaction, I would not execute the hedge until the forward rate is verified. If the executable rate is close to the CIP-implied rate, I would still consider a forward for its operational simplicity, but the choice between the forward, money-market hedge, and put would depend on actual costs and management's need for flexibility.
+### Recommendation Under a Revised Forward Quote
+
+If the bank requotes at approximately 1.1095 USD/EUR, I would still recommend that the CFO execute the forward hedge. At this revised rate, the company would lock in $13,314,000, compared with $13,313,834.41 from the money-market hedge and minimum net proceeds of $13,084,073.71 from the EUR put.
+
+Although the forward would provide only $165.59 more than the money-market hedge, I would prioritize its operational simplicity, cash-flow certainty, and ability to avoid additional borrowing. The forward would also avoid the upfront premium associated with the EUR put.
+
+I would switch to the money-market hedge if the company's actual borrowing and investing rates produced meaningfully higher net proceeds after transaction costs and the company had sufficient borrowing capacity. I would switch to the EUR put if management prioritized retaining the benefits of euro appreciation and was comfortable accepting a lower guaranteed cash flow.
+
+At a revised forward rate of 1.1095, the EUR put would outperform the forward if the settlement exchange rate exceeded approximately 1.12436 USD/EUR. However, because the company's primary objective is cash-flow protection rather than speculation, I would still recommend the forward.
+
+### Most Likely Explanation for the Parity Discrepancy
+
+In my judgment, the most likely explanation for the 5.03% parity discrepancy is that the original forward rate of 1.1653 USD/EUR is an assigned academic scenario value rather than a contemporaneous executable market quote. Although differences in borrowing rates, credit spreads, and transaction costs could contribute, I believe the assigned nature of the forward rate is the strongest explanation supported by the available documentation.
+
+To confirm this explanation, I would request a timestamped, executable 91-day forward quote from the company's bank for selling €12 million against USD. I would also obtain contemporaneous spot rates and applicable borrowing and investing rates for the same settlement date. If the verified forward quote is close to the CIP-implied rate, this would support my assessment that the original discrepancy resulted primarily from the assigned pricing assumption.
+
+**Final recommendation:** I recommend that the CFO execute the forward hedge at either the original assigned rate of 1.1653, if verified, or a revised executable rate near 1.1095. In both cases, the forward remains my preferred strategy because it aligns with the company's objective of protecting predictable USD cash flows.
 
 ## E. Executive Justification
 
@@ -114,9 +130,11 @@ From a financial management perspective, the main purpose of hedging this receiv
 
 ### Final Decision
 
-I recommend a forward hedge for the €12 million receivable, subject to verification of an executable 91-day forward quote and confirmation of the company's settlement and credit requirements.
+I recommend that the CFO approve a 91-day forward hedge for the €12 million receivable, whether the original rate of 1.1653 USD/EUR is confirmed or the bank requotes near 1.1095 USD/EUR.
 
-The modeled forward provides the strongest combination of cash-flow certainty, operational simplicity, and guaranteed USD proceeds. However, the unusually large difference between the assigned forward rate and the CIP-implied rate means that the company's actual decision must be based on verified market terms rather than the assigned scenario alone.
+At the revised rate, the company would secure $13,314,000 in USD proceeds. Although this is approximately $669,600 less than the original modeled forward proceeds, it still provides cash-flow certainty without requiring additional borrowing or an upfront option premium.
 
-This approach allows management to prioritize financial stability while ensuring that the hedge is both economically reasonable and practical to execute.
+My recommendation prioritizes financial stability and operational simplicity rather than maximizing potential gains from currency movements. I would reconsider the money-market hedge if verified financing rates and transaction costs produced a meaningful financial advantage, or the EUR put if management explicitly prioritized upside flexibility over higher guaranteed proceeds.
+
+The CFO should authorize the forward hedge once the executable quote, settlement date, counterparty requirements, and transaction costs have been confirmed.
 
