@@ -131,6 +131,24 @@ Identify any missing information or ambiguities in the documents. Do not assume 
 
 **Output saved:** Section 7 of `analysis/2026-11-18-transmission-parts-validation-analysis.md`
 
+### Prompt 5: Final Project Review and Repository Polish (ChatGPT)
+
+**Date:** November 30, 2026
+
+**Task:** Review the completed FX hedging project, address documentation gaps, strengthen the final CFO recommendation, and improve repository organization.
+
+**Result:** Revised the CFO decision memo to explicitly recommend the forward hedge even if the bank requotes near 1.1095 USD/EUR. Classified the seven findings identified by Muse, documented corrective actions, clarified premium-financing terminology and market-data retrieval dates, and updated both README files to improve project navigation.
+
+**Verification:** Confirmed that the project links in the FX Hedging README open the correct files. Retained the original independent Muse output and distinguished academic modeling assumptions from executable market quotes.
+
+**Files updated:**
+- CFO Decision Memo
+- Stage 5 Validation Analysis
+- Stage 4 Market-Data Memo
+- Main README.md
+- capabilities/fx-hedging/README.md
+- AI Prompt Log
+
 ### Overall AI Use and Verification
 
 AI was used to independently calculate hedge outcomes, organize financial comparisons, and assist with writing and reviewing the final reports. The results were compared with the Excel model and supported by separate hand calculations.
