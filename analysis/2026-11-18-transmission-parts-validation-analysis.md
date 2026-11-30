@@ -149,23 +149,35 @@ The EUR put hedge provides a minimum of approximately $13,084,074 after financin
 
 ## 5. Documentation Gaps Identified by Muse
 
-Although Muse reproduced the main hedge calculations, its independent review identified several areas where my documentation could be clearer.
+Although Muse reproduced the main hedge calculations, its independent review identified several areas where my documentation could be clearer. I classified each finding and evaluated whether it required a correction to the workbook, specification, or supporting documentation.
 
-1. **Forward-rate verification:** The assigned forward rate of 1.1653 USD/EUR is substantially higher than the CIP-implied rate of approximately 1.109486. A contemporaneous bank requote is needed before using the forward rate for an actual transaction.
+| Finding | Classification | Diagnosis | Corrective action and status |
+|---|---|---|---|
+| 1. Forward-rate verification | Specification ambiguity | The assigned forward rate of 1.1653 USD/EUR is substantially higher than the CIP-implied rate of approximately 1.109486. Its executable status is unverified. | Addressed in the revised CFO memo. A verified bank quote is required before execution. Market verification remains pending. |
+| 2. Option strike consistency | Specification ambiguity | Stage 2 uses an earlier strike of 1.1188, while Stage 4 uses an updated assumed ATM strike of 1.1052. The specification does not clearly establish input precedence. | Used the updated Stage 4 strike consistently in the model and identified input precedence as a proposed specification v2 improvement. |
+| 3. Interest-rate limitations | Specification ambiguity | Treasury and EURIBOR rates are benchmark proxies rather than confirmed company-specific financing rates. | Documented the limitations and required actual borrowing and investing rates before execution. |
+| 4. Option assumptions | Specification ambiguity | Option premiums are assigned values, and the expiration date and exercise style are not explicitly confirmed. | Retained the assumptions for academic modeling and identified verified option terms as a requirement before execution. |
+| 5. Premium-financing terminology | Stage 4 memo documentation error | The original wording did not clearly distinguish the initial $176,400 premium from the additional $1,926.29 financing cost. | Corrected on November 30, 2026, in Section 4 of the Stage 4 market-data memo. The revised explanation distinguishes the initial premium from its financing cost. |
+| 6. Date documentation | Stage 4 memo documentation error | The original November 15 memo date did not clearly reflect the updated interest-rate retrieval date of November 18. | Corrected on November 30, 2026, by adding the original memo date, market-data revision date, and latest revision date. The exact settlement calendar date still requires confirmation. |
+| 7. Company risk considerations | Specification ambiguity | The company's risk tolerance, hedging policy, counterparty requirements, and treatment of delayed receivables are not fully specified. | Addressed in the CFO memo through cash-flow protection, liquidity, counterparty risk, and delayed-payment considerations. Management confirmation remains necessary. |
 
-2. **Option strike consistency:** The Stage 2 specification references an earlier put strike of 1.1188, while the updated Stage 4 memo uses an assumed at-the-money strike of 1.1052. The documentation should explicitly explain that the strike was updated with the spot-rate assumption.
+### Comparison of Muse's Recommendation and My Recommendation
 
-3. **Interest-rate limitations:** The 3-month U.S. Treasury yield and 3-month EURIBOR are benchmark proxies, not necessarily the rates the company could obtain for borrowing or investing. Actual financing rates, credit spreads, and transaction costs could change the money-market hedge outcome.
+Muse and I both recommend the forward hedge under the original assigned scenario because it provides the highest guaranteed USD proceeds of $13,983,600. We also agree that the original forward quote must be verified before execution.
 
-4. **Option assumptions:** The put and call premiums are assigned scenario values rather than independently verified market quotes. The documents also do not establish the option exercise style or confirm a 91-day expiration date.
+However, Muse identifies the forward and money-market hedge as nearly equivalent if the bank requotes near the CIP-implied rate without explicitly selecting one strategy under that revised scenario.
 
-5. **Premium-financing terminology:** The memo describes $13,086,000 as put proceeds before financing. More precisely, that amount is after deducting the initial $176,400 premium but before accounting for the additional $1,926.29 financing cost.
+My recommendation goes further by selecting the forward hedge even if the bank requotes near 1.1095 USD/EUR. At this rate, the forward would provide $13,314,000, compared with $13,313,834.41 from the money-market hedge. I prefer the forward because of its operational simplicity, cash-flow certainty, and ability to avoid additional borrowing.
 
-6. **Date documentation:** The memo is dated November 15, 2026, but includes rate updates retrieved November 18, 2026. This reflects a later revision and should be clearly identified. The exact settlement calendar date should also be confirmed.
+I would reconsider the money-market hedge if verified financing rates produced meaningfully higher net proceeds after transaction costs, or the EUR put if management prioritized retaining upside potential.
 
-7. **Company risk considerations:** The documents do not specify the company's risk tolerance, hedging policy, counterparty credit requirements, or treatment of a delayed or unpaid receivable. These factors could affect the final hedging decision.
+### Overall Diagnosis
 
-These findings show that an independent AI review can identify documentation gaps even when its numerical calculations agree with the workbook. The results also reinforce the importance of distinguishing an internally consistent financial model from a hedge that could actually be executed under current market conditions.
+None of the seven findings represents an identified LLM calculation error or workbook calculation error. Five findings concern specification ambiguities or missing assumptions, while two concern errors in my Stage 4 memo documentation.
+
+Both memo documentation errors have been corrected. The remaining specification limitations are documented and addressed through proposed improvements or requirements for verification before an actual transaction.
+
+These findings demonstrate that independent AI validation can identify documentation weaknesses even when numerical calculations agree with the workbook. They also reinforce the importance of distinguishing an internally consistent financial model from an executable financial transaction.
 
 ## 6. Final Validation Assessment and Recommended Improvements
 
