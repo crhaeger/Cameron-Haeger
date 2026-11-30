@@ -24,7 +24,7 @@ Bachelor of Business Administration in Finance
 
 ## Experience & Projects
 
-This portfolio will showcase selected finance, business, and academic projects that demonstrate my analytical, financial, and professional skills.
+This portfolio showcases my experience in financial modeling, foreign-exchange risk management, market-data analysis, and financial decision-making. My completed FX hedging project demonstrates my ability to develop financial models, independently validate calculations, evaluate risk, and communicate strategic recommendations to executive decision-makers.
 
 ## Resume
 
@@ -44,9 +44,11 @@ I also used an independent AI analysis to validate the model's calculations and 
 **Key finding:** Under the assigned scenario assumptions, the forward hedge produces $13,983,600 in fixed USD proceeds and performs best across the tested exchange rates. However, the assigned forward rate must be verified before executing a real hedge.
 
 ### Project Files
+- **[Stage 1 Executive Brief](docs/briefs/2026-10-25-transmission-parts-hedge-brief.md)** — Initial exposure assessment, project objectives, and preliminary hedging recommendation.
 
 - **[FX Hedging Specification](capabilities/fx-hedging/spec.md)** — Model requirements, assumptions, and calculation methodology.
 - **[Excel Hedging Model](capabilities/fx-hedging/model.xlsx)** — Financial calculations and exchange-rate sensitivity analysis.
+- **[Stage 3 Build Audit](analysis/2026-11-11-transmission-parts-build-audit-analysis.md)** — Workbook construction, formula integrity, and model compliance verification.
 - **[Market-Data Memo](data/2026-11-15-transmission-parts-market-data-memo.md)** — Exchange-rate observations, interest-rate inputs, and supporting assumptions.
 - **[Independent AI Output](analysis/2026-11-18-transmission-parts-muse-independent-output.md)** — Original independent hedge calculations produced by Muse.
 - **[Validation Analysis](analysis/2026-11-18-transmission-parts-validation-analysis.md)** — Comparison with Excel, hand calculations, sensitivity analysis, and specification retrospective.
